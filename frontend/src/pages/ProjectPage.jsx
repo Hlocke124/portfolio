@@ -3,6 +3,7 @@ import Navbar from "../components/Navbar.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
 import scamazonImage from "../assets/Scamazon.png";
 import qaImage from "../assets/QA_Photo.png";
+import timecodeImage from "../assets/Timecode_Photo.png";
 
 const ProjectPage = () => {
     return (
@@ -40,8 +41,8 @@ const ProjectPage = () => {
                     <ProjectCard
                         title="Media Frame & Timecode Automation"
                         description="Automates frame matching, filesystem mapping, timecode extraction, and media preview distribution"
-                        image={""}
-                        github=""
+                        image={timecodeImage}
+                        github="https://github.com/Hlocke124/timecode-automation"
                         technologies={[
                             "Python",
                             "MongoDB",
@@ -54,10 +55,11 @@ const ProjectPage = () => {
                         title="VFX & Video Processing Automation"
                         description="Automates video rendering, metadata extraction, watermarking, and thumbnail generation"
                         image={""}
-                        github=""
+                        github="https://github.com/Hlocke124/video-processing-automation"
                         technologies={[
                             "Python",
                             "FFmpeg",
+                            "Argparse",
                             "Blender"
                         ]}
                     />

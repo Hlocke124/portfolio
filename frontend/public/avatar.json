@@ -2,6 +2,7 @@
   {
     "id": 1,
     "name": "Henry Locke",
+    "bio": "Hi, I am currently a Senior at California State University, Northridge majoring in computer science, with an expected graduation date of Spring 2027. I enjoy doing both backend and frontend programming. I am passionated about going into the field of Machine Learning and AI development after graduation. Co-author of the research paper, Thermal-aware Energy-efficient Workload Scheduling for Data Centers",
     "github": "https://github.com/Hlocke124",
     "linkedin": "https://www.linkedin.com/in/henry-locke-40a1662a2/",
     "avatar": "assets/henrylocke.jpg"

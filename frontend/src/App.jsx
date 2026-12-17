@@ -6,6 +6,8 @@ import ExperiencePage from "./pages/ExperiencePage.jsx"
 import EducationPage from "./pages/EducationPage.jsx"
 import PhotoPage from "./pages/PhotoPage.jsx"
 import ProjectPage from "./pages/ProjectPage.jsx"
+import ResearchPage from "./pages/ResearchPage.jsx"
+import ResumePage from "./pages/ResumePage.jsx"
 
 function App() {
     return (
@@ -18,6 +20,8 @@ function App() {
                 <Route path="/education" element={<EducationPage />} />
                 <Route path="/photos" element={<PhotoPage />} />
                 <Route path="/projects" element={<ProjectPage />} />
+                <Route path ="/research" element={<ResearchPage />} />
+                <Route path ="/resume" element={<ResumePage />} />
             </Routes>
         </div>
     )

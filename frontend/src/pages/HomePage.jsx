@@ -19,7 +19,7 @@ const HomePage = () => {
             <div className="container mx-auto px-4 py-8 p-5 max-w">
                 <div className="item-center flex justify-center mt-6">
                     {devs.map((dev) => (
-                        <AvatarCard key={dev.id} avatar={dev.avatar} name={dev.name} github={dev.github} linkedin={dev.linkedin}/>
+                        <AvatarCard key={dev.id} avatar={dev.avatar} name={dev.name} bio={dev.bio} github={dev.github} linkedin={dev.linkedin}/>
                     ))}
                 </div>
             </div>
